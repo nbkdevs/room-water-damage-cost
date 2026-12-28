@@ -1,7 +1,10 @@
 # Product Hunt Listing — Water Damage Cost by Room Calculator
 
 - **Name:** Water Damage Cost by Room Calculator
-- **Tagline:** Room-by-room water damage cost ranges & drying day estimates
+- **Tagline:** Estimate water damage repair costs, room by room
 - **Website URL:** https://waterdamagewilmer.com/
-- **Description:** Select affected rooms (kitchen, bathroom, living area, bedroom, garage), exposure hours, and whether sewage or mold containment is needed to compute an itemized low-to-high cost range and expected drying timeline. Ships as open-source npm & PyPI packages.
-- **Maker Comment:** Built for homeowners planning [water damage restoration Wilmer](https://waterdamagewilmer.com/). Source on [GitHub](https://github.com/nbkdevs/room-water-damage-cost) alongside our [Water Damage Claim Logger](https://github.com/nbkdevs/water-damage-claim-logger). Outputs are general planning estimates and documentation aids only. They are not a substitute for an on-site professional inspection, make no health claims, and provide no insurance coverage advice or guarantees.
+- **Gallery:** `listings/ph-gallery-1270x760-1-overview.png`, `listings/ph-gallery-1270x760-2-scenario.png`, `listings/ph-gallery-1270x760-3-scenario.png`
+- **Thumbnail:** `listings/ph-thumbnail-240.png` (240x240)
+- **Description:**
+  A free browser calculator for homeowners planning repairs after a leak or flood. Add each affected room (kitchen, bathroom, living area, bedroom, hallway, garage) with its size, water category, and whether drywall tear-out or cabinets are involved. You get a low-to-high cost range for each room and the whole home, split into extraction and drying vs. rebuild, plus expected drying days and notes. No install or sign-up. Planning estimates only; no insurance coverage promises, and not a substitute for an on-site professional inspection.
+- **Maker Comment:** Built for homeowners planning [water damage restoration Wilmer](https://waterdamagewilmer.com/). Source on [GitHub](https://github.com/nbkdevs/room-water-damage-cost) alongside our [Water Damage Claim Logger](https://github.com/nbkdevs/water-damage-claim-logger).
