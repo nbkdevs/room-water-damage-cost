@@ -2,6 +2,19 @@
 
 - Tracking Sheet: https://docs.google.com/spreadsheets/d/1vx5sH6bxACDmdtHOx7xFTJbAsNa0Z7RxOIjBPacHNcU/edit
 - Live (7): npm, pub.dev, crates.io (flooring-damage-checker 1.0.0, https://crates.io/crates/flooring-damage-checker), RubyGems, Docker Hub, Hugging Face Space, ClawHub
-- docs.rs auto-mirror: https://docs.rs/flooring-damage-checker/latest/flooring_damage_checker/
 - Rate-limited: GitHub (5 repos, still blocked by the secondary rate limit on retry at 4:37 PM PKT), PyPI (429, still 429 on retry at 4:36 PM PKT)
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
+
+## Newly live
+- **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.flooring-damage-checker -> https://waterdamagewilmer.com/service/water-damage-repair/
+
+## Auto-mirrors (site link verified)
+- **docs.rs** — https://docs.rs/crate/flooring-damage-checker/latest -> https://waterdamagewilmer.com/service/water-damage-repair/
+- **UNPKG** — https://app.unpkg.com/room-water-damage-cost@1.0.0 -> https://waterdamagewilmer.com/
+- **jsDelivr** — https://www.jsdelivr.com/package/npm/room-water-damage-cost -> https://waterdamagewilmer.com/
+- **npm.io** — https://npm.io/package/room-water-damage-cost -> https://waterdamagewilmer.com/
+- **npmx.dev** — https://npmx.dev/package/room-water-damage-cost -> https://waterdamagewilmer.com/
+- **PkgStats** — https://pkgstats.com/pkg:room-water-damage-cost -> https://waterdamagewilmer.com/
+- **deps.dev** — https://deps.dev/npm/room-water-damage-cost/1.0.0 -> https://waterdamagewilmer.com/
+- **ecosyste.ms** — not logged: the package page does not show the site link.
+- **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
