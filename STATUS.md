@@ -16,5 +16,5 @@
 - **npmx.dev** — https://npmx.dev/package/room-water-damage-cost -> https://waterdamagewilmer.com/
 - **PkgStats** — https://pkgstats.com/pkg:room-water-damage-cost -> https://waterdamagewilmer.com/
 - **deps.dev** — https://deps.dev/npm/room-water-damage-cost/1.0.0 -> https://waterdamagewilmer.com/
-- **ecosyste.ms** — not logged: the package page does not show the site link.
+- **ecosyste.ms** — https://packages.ecosyste.ms/registries/npmjs.org/packages/room-water-damage-cost -> https://waterdamagewilmer.com/
 - **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
