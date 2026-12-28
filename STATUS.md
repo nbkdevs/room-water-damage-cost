@@ -6,6 +6,7 @@
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
 
 ## Newly live
+- **Peerlist** — https://peerlist.io/nbkdevs/project/water-damage-cost-by-room-calculator — Live -> https://waterdamagewilmer.com/
 - **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.flooring-damage-checker -> https://waterdamagewilmer.com/service/water-damage-repair/
 
 ## Auto-mirrors (site link verified)
@@ -21,3 +22,4 @@
 
 ## Pending Review
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/water-damage-claim-logger/ — Pending Review. Homepage and support set to site homepage.
+- **Product Hunt** — https://www.producthunt.com/products/water-damage-cost-by-room-calculator — Pending Review. Scheduled for Jan 1, 2027 at 1:01 PM PKT.
