@@ -23,3 +23,4 @@
 ## Pending Review
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/water-damage-claim-logger/ — Pending Review. Homepage and support set to site homepage.
 - **Product Hunt** — https://www.producthunt.com/products/water-damage-cost-by-room-calculator — Pending Review. Scheduled for Jan 1, 2027 at 1:01 PM PKT.
+- **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/balpggnmdjlmghdohndkgenceelcneme — Pending Review. Privacy link to /privacy/; public URL works after approval
