@@ -18,3 +18,6 @@
 - **deps.dev** — https://deps.dev/npm/room-water-damage-cost/1.0.0 -> https://waterdamagewilmer.com/
 - **ecosyste.ms** — https://packages.ecosyste.ms/registries/npmjs.org/packages/room-water-damage-cost -> https://waterdamagewilmer.com/
 - **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
+
+## Pending Review
+- **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/water-damage-claim-logger/ — Pending Review. Homepage and support set to site homepage.
