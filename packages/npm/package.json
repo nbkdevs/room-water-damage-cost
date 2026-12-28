@@ -1,0 +1,26 @@
+{
+  "name": "room-water-damage-cost",
+  "version": "1.0.0",
+  "description": "Calculate per-room water damage restoration cost ranges and drying timelines using published Wilmer, TX pricing tiers.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "room-water-damage-cost": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/index.test.js"
+  },
+  "keywords": [
+    "water-damage",
+    "cost-calculator",
+    "restoration",
+    "home-repair"
+  ],
+  "author": "nbkdevs",
+  "license": "MIT",
+  "homepage": "https://waterdamagewilmer.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nbkdevs/room-water-damage-cost.git"
+  }
+}

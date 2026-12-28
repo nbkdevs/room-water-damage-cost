@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "room-water-damage-cost"
+version = "1.0.0"
+description = "Per-room water damage restoration cost estimator and drying timeline calculator."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "nbkdevs" }]
+requires-python = ">=3.9"
+
+[project.urls]
+Homepage = "https://waterdamagewilmer.com/"
+Repository = "https://github.com/nbkdevs/room-water-damage-cost"
+
+[project.scripts]
+room-water-damage-cost = "room_water_damage_cost.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
