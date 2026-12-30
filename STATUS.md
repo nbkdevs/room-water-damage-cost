@@ -6,6 +6,7 @@
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
 
 ## Newly live
+- **Packagist** — https://packagist.org/packages/wilmerrestoration/post-flood-mold-prevention — Live -> https://waterdamagewilmer.com/service/mold-remediation/
 - **GitHub** — https://github.com/nbkdevs/room-water-damage-cost — Live -> https://waterdamagewilmer.com/
 - **GitHub** — https://github.com/nbkdevs/water-damage-claim-logger — Live -> https://waterdamagewilmer.com/
 - **GitHub** — https://github.com/nbkdevs/flooring-damage-checker — Live -> https://waterdamagewilmer.com/service/water-damage-repair/
