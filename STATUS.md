@@ -1,11 +1,12 @@
 # waterdamagewilmer.com — Release Status
 
 - Tracking Sheet: https://docs.google.com/spreadsheets/d/1vx5sH6bxACDmdtHOx7xFTJbAsNa0Z7RxOIjBPacHNcU/edit
-- Live (7): npm, pub.dev, crates.io (flooring-damage-checker 1.0.0, https://crates.io/crates/flooring-damage-checker), RubyGems, Docker Hub, Hugging Face Space, ClawHub
-- Rate-limited: GitHub (5 repos, still blocked by the secondary rate limit on retry at 4:37 PM PKT), PyPI (429, still 429 on retry at 4:36 PM PKT)
+- Live (8): PyPI, npm, pub.dev, crates.io (flooring-damage-checker 1.0.0, https://crates.io/crates/flooring-damage-checker), RubyGems, Docker Hub, Hugging Face Space, ClawHub
+- Rate-limited: GitHub (5 repos, queued for paced retries)
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
 
 ## Newly live
+- **PyPI** — https://pypi.org/project/room-water-damage-cost/ — Live -> https://waterdamagewilmer.com/
 - **Peerlist** — https://peerlist.io/nbkdevs/project/water-damage-cost-by-room-calculator — Live -> https://waterdamagewilmer.com/
 - **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.flooring-damage-checker -> https://waterdamagewilmer.com/service/water-damage-repair/
 
