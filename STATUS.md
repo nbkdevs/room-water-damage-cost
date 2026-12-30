@@ -14,6 +14,10 @@
 - **PyPI** — https://pypi.org/project/room-water-damage-cost/ — Live -> https://waterdamagewilmer.com/
 - **Peerlist** — https://peerlist.io/nbkdevs/project/water-damage-cost-by-room-calculator — Live -> https://waterdamagewilmer.com/
 - **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.flooring-damage-checker -> https://waterdamagewilmer.com/service/water-damage-repair/
+- **SourceForge** — https://sourceforge.net/projects/post-flood-mold-prevention/ — Live -> https://waterdamagewilmer.com/service/mold-remediation/
+- **GitLab** — https://gitlab.com/nbkdevs/room-water-damage-cost — Live -> https://waterdamagewilmer.com/
+- **Bitbucket** — https://bitbucket.org/nbkdevs/water-damage-claim-logger — Live -> https://waterdamagewilmer.com/
+- **Codeberg** — https://codeberg.org/nbkdevs/flooring-damage-checker — Live -> https://waterdamagewilmer.com/service/water-damage-repair/
 
 ## Auto-mirrors (site link verified)
 - **docs.rs** — https://docs.rs/crate/flooring-damage-checker/latest -> https://waterdamagewilmer.com/service/water-damage-repair/
@@ -30,6 +34,7 @@
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/water-damage-claim-logger/ — Pending Review. Homepage and support set to site homepage.
 - **Product Hunt** — https://www.producthunt.com/products/water-damage-cost-by-room-calculator — Pending Review. Scheduled for Jan 1, 2027 at 1:01 PM PKT.
 - **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/balpggnmdjlmghdohndkgenceelcneme — Pending Review. Privacy link to /privacy/; public URL works after approval
+- **Amazon Appstore** — Leak Damage Record Book — Pending Review (no ASIN assigned yet)
 
 ## Skipped
 - **Chrome Web Store theme** — Skipped. Skipped; Chrome themes are not relevant enough
