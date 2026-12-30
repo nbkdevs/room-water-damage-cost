@@ -2,11 +2,13 @@
 
 - Tracking Sheet: https://docs.google.com/spreadsheets/d/1vx5sH6bxACDmdtHOx7xFTJbAsNa0Z7RxOIjBPacHNcU/edit
 - Live (9): GitHub, PyPI, npm, pub.dev, crates.io (flooring-damage-checker 1.0.0, https://crates.io/crates/flooring-damage-checker), RubyGems, Docker Hub, Hugging Face Space, ClawHub
-- Remaining: GitHub (4 repos, queued for paced retries: water-damage-claim-logger, flooring-damage-checker, post-flood-mold-prevention, water-leak-volume)
+- Remaining: GitHub (2 repos, queued for paced retries: post-flood-mold-prevention, water-leak-volume)
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
 
 ## Newly live
 - **GitHub** — https://github.com/nbkdevs/room-water-damage-cost — Live -> https://waterdamagewilmer.com/
+- **GitHub** — https://github.com/nbkdevs/water-damage-claim-logger — Live -> https://waterdamagewilmer.com/
+- **GitHub** — https://github.com/nbkdevs/flooring-damage-checker — Live -> https://waterdamagewilmer.com/service/water-damage-repair/
 - **PyPI** — https://pypi.org/project/room-water-damage-cost/ — Live -> https://waterdamagewilmer.com/
 - **Peerlist** — https://peerlist.io/nbkdevs/project/water-damage-cost-by-room-calculator — Live -> https://waterdamagewilmer.com/
 - **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.flooring-damage-checker -> https://waterdamagewilmer.com/service/water-damage-repair/
