@@ -19,6 +19,7 @@
 - **GitLab** — https://gitlab.com/nbkdevs/room-water-damage-cost — Live -> https://waterdamagewilmer.com/
 - **Bitbucket** — https://bitbucket.org/nbkdevs/water-damage-claim-logger — Live -> https://waterdamagewilmer.com/
 - **Codeberg** — https://codeberg.org/nbkdevs/flooring-damage-checker — Live -> https://waterdamagewilmer.com/service/water-damage-repair/
+- **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/balpggnmdjlmghdohndkgenceelcneme — Live (verified Dec 31, 2026). Privacy link to /privacy/.
 
 ## Auto-mirrors (site link verified)
 - **docs.rs** — https://docs.rs/crate/flooring-damage-checker/latest -> https://waterdamagewilmer.com/service/water-damage-repair/
@@ -34,7 +35,6 @@
 ## Pending Review
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/water-damage-claim-logger/ — Pending Review. Homepage and support set to site homepage.
 - **Product Hunt** — https://www.producthunt.com/products/water-damage-cost-by-room-calculator — Pending Review. Scheduled for Jan 1, 2027 at 1:01 PM PKT.
-- **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/balpggnmdjlmghdohndkgenceelcneme — Pending Review. Privacy link to /privacy/; public URL works after approval
 - **Amazon Appstore** — Leak Damage Record Book — Pending Review (no ASIN assigned yet)
 
 ## Skipped
